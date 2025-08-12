@@ -1,3 +1,18 @@
+python -m venv venv
+python3 -m venv venv
+py -3 -m venv venv
+
 cd C:\tmp\KZN\activate
 
+cd C:\tmp\KZN\KZN_CoGTA_Survey
+
 venv\Scripts\activate
+
+streamlit run streamlit_catchment_ui.py
+cd C:\temp\PythonGIS
+
+pip install streamlit-folium
+
+pip install streamlit folium geopandas pandas
+
+streamliot run hazard_survey_app.py
